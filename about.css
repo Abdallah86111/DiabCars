@@ -1,0 +1,63 @@
+@font-face {
+    font-family: 'sterion';
+    src: url(Sterion-BF660d833eb3cc6.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    margin: 15px;
+    background-color: #f4f4f4;
+}
+
+h2{
+    margin: 5px;
+    padding-top: 10px;
+    padding: 30px;
+    font-family: 'sterion';
+    text-align: center;
+     font-size: 60px;
+     color:#404040;
+     background-color: #f4f4f4;
+     border-radius: 10px;
+}
+p{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: justify;
+    letter-spacing: 1px;
+    padding: 20px;
+    color: #404040;
+}
+.nav{
+    width: 100%;
+    padding: 20px 0px;
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    border-radius: 10px;
+    margin-bottom: 50px;
+}
+ .nav a{
+    position: relative;
+    text-decoration: none;
+    color: black;
+    padding: 0 10px;
+    font-family: 'sterion';
+}
+ a::after{
+    content: "";
+    background-color: black;
+    bottom: -10px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    position: absolute;
+}
+a:hover::after{
+    width: 100%;
+    transition: .3s;
+}

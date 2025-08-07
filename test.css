@@ -1,0 +1,11 @@
+.ppp{
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+    height: 100%;
+   align-items: center;
+
+}
+h1{
+   padding-top: 200px;
+}
